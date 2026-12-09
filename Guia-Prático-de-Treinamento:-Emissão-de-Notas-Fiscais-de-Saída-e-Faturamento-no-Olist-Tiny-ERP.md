@@ -6,7 +6,7 @@ Este guia reúne os procedimentos operacionais e boas práticas para a equipe de
 
 Antes de iniciar qualquer emissão de nota fiscal, certifique-se de que a conta no ERP atende aos requisitos fiscais e cadastrais exigidos pela Secretaria da Fazenda (Sefaz):
 
-* **Ambiente de Emissão:** A conta deve estar configurada no **Ambiente de Produção** para gerar notas com validade jurídica. Verifique em `menu &gt; início &gt; configurações &gt; aba notas fiscais &gt; Configuração da Nota Fiscal Eletrônica (NFe)`.
+* **Ambiente de Emissão:** A conta deve estar configurada no **Ambiente de Produção** para gerar notas com validade jurídica. Verifique em `Menu > Início > Configurações > aba Notas Fiscais > Configuração da Nota Fiscal Eletrônica (NFe)`.
 * **Credenciamento e Certificado Digital:** A empresa precisa estar autorizada a emitir notas na Sefaz do seu estado e possuir um Certificado Digital A1 ativo e instalado na conta.
 * **Dados Cadastrais da Empresa:** É obrigatório que CNPJ, Inscrição Estadual (IE) e Código de Regime Tributário estejam preenchidos corretamente nas configurações gerais.
 * **Natureza de Operação:** As regras fiscais e de cálculo de impostos devem estar previamente cadastradas (ex.: Venda de Mercadoria, Bonificação, Exportação).
