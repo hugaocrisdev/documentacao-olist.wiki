@@ -6,7 +6,7 @@ Antes de iniciar qualquer operação de emissão de saída ou registro de entrad
 
 ### 1.1 Cadastro da Empresa e Certificado Digital
 
-* **Dados Fiscais**: Confirme em `menu &gt; configurações` se os dados jurídicos da empresa estão atualizados: CNPJ, Inscrição Estadual (IE) e Código de Regime Tributário (Simples Nacional, Lucro Presumido ou Lucro Real).
+**Dados Fiscais**: Confirme em `Menu > Configurações` se os dados jurídicos da empresa estão atualizados: CNPJ, Inscrição Estadual (IE) e Código de Regime Tributário (Simples Nacional, Lucro Presumido ou Lucro Real).
 * **Certificado Digital**: O certificado digital (modelo A1 no formato `.pfx`) deve estar instalado e ativado na conta. Ele é obrigatório para a assinatura digital dos XMLs e para a comunicação com os webservices da Sefaz (incluindo o buscador automático de notas de entrada).
 
 ### 1.2 Ambiente de Emissão (Homologação vs. Produção)
