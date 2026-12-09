@@ -1,5 +1,3 @@
-# Guia Prático de Treinamento: Emissão de Notas Fiscais de Saída e Faturamento no Olist Tiny ERP
-
 Este guia reúne os procedimentos operacionais e boas práticas para a equipe de faturamento e vendas realizar a emissão, autorização e gestão de Notas Fiscais Eletrônicas de Saída (NF-e) dentro do Olist Tiny ERP.
 
 ---
