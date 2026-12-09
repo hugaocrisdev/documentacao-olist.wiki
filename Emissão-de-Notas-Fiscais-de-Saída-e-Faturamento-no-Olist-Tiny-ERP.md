@@ -1,4 +1,4 @@
-Este guia reúne os procedimentos operacionais e boas práticas para a equipe de faturamento e vendas realizar a emissão, autorização e gestão de Notas Fiscais Eletrônicas de Saída (NF-e) dentro do Olist Tiny ERP.
+### Este guia reúne os procedimentos operacionais e boas práticas para a equipe de faturamento e vendas realizar a emissão, autorização e gestão de Notas Fiscais Eletrônicas de Saída (NF-e) dentro do Olist Tiny ERP.
 ---
 1. Pré-requisitos e Configurações Iniciais do Sistema
 Antes de iniciar qualquer operação de emissão de saída ou registro de entrada, é fundamental garantir que a conta no ERP esteja devidamente homologada e configurada perante os órgãos fiscais.
