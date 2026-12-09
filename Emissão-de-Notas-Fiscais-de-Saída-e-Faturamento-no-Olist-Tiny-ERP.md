@@ -13,7 +13,7 @@ Antes de iniciar qualquer operação de emissão de saída ou registro de entrad
 
 O ERP permite alternar entre o ambiente de testes e o ambiente com validade jurídica:
 
-1. Acesse `menu &gt; início &gt; configurações &gt; aba notas fiscais &gt; Configuração da Nota Fiscal Eletrônica (NFe)`.
+1. Acesse `Menu > Início > Configurações > aba Notas Fiscais > Configuração da Nota Fiscal Eletrônica (NFe)`.
 2. Em **Acesse a nova configuração de ambiente das notas fiscais**, selecione:
   * **Ambiente de Homologação**: Utilizado estritamente para testes de comunicação e validação de regras fiscais sem valor jurídico.
   * **Ambiente de Produção**: Gera notas fiscais oficiais com validade fiscal e comercial.
