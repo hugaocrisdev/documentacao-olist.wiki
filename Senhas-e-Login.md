@@ -4,6 +4,16 @@
 ### Login: shoppingesteticabr@gmail.com
 ### Senha: Entre2026!
 
+### https://app.mintegra.com.br/usuarios/login
+### Login: omieriosul@gmail.com
+### Senha: Markseven@2626**
+
+### https://app.omie.com.br/
+### Login: desenvolvimento@markseven.com.br
+### Senha: Markseven@2626***
+
+
+
 Certificado digital
 Diferença entre as notas
 
