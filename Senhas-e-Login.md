@@ -16,6 +16,12 @@
 ### Login: desenvolvimento@markseven.com.br
 ### Senha: Markseven@2626***
 
+# Hostinger
+
+### https://mail.hostinger.com/v2/auth/login
+### Login: marketplace@markseven.com.br
+### Senha: s8$Z13nkF=/A
+
 
 
 Certificado digital
