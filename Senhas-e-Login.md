@@ -22,6 +22,11 @@
 ### Login: marketplace@markseven.com.br
 ### Senha: s8$Z13nkF=/A
 
+# Chatgpt
+
+### Login: andrian@markseven.com.br
+### Senha: Markseven@2027
+
 #
 
 Certificado digital
