@@ -27,7 +27,19 @@
 ### Login: andrian@markseven.com.br
 ### Senha: Markseven@2027
 
+# Bling
+
+### Login: markseven@arenaon
+### Senha: @Mkseven1234
+
 #
+
+
+
+
+
+
+
 
 Certificado digital
 Diferença entre as notas
