@@ -22,6 +22,10 @@
 ### Login: marketplace@markseven.com.br
 ### Senha: s8$Z13nkF=/A
 
+### https://mail.hostinger.com/
+### Login: desenvolvimento@markseven.com.br
+### Senha: Markseven@2626**
+
 # Chatgpt
 
 ### Login: andrian@markseven.com.br
